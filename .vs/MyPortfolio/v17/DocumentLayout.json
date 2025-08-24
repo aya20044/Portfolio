@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Backend-Journey\\REST-API\\MyPortfolio\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9E1EA8BA-2E8B-423A-9400-14964AB4DAD3}|Infrastructure\\Infrastructure.csproj|d:\\backend-journey\\rest-api\\myportfolio\\infrastructure\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E1EA8BA-2E8B-423A-9400-14964AB4DAD3}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D78A6F6D-67BF-4B4E-A8EC-8814B141711E}|Core\\Core.csproj|d:\\backend-journey\\rest-api\\myportfolio\\core\\entities\\entitybase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D78A6F6D-67BF-4B4E-A8EC-8814B141711E}|Core\\Core.csproj|solutionrelative:core\\entities\\entitybase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E1EA8BA-2E8B-423A-9400-14964AB4DAD3}|Infrastructure\\Infrastructure.csproj|d:\\backend-journey\\rest-api\\myportfolio\\infrastructure\\unitofwork\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E1EA8BA-2E8B-423A-9400-14964AB4DAD3}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\unitofwork\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D78A6F6D-67BF-4B4E-A8EC-8814B141711E}|Core\\Core.csproj|d:\\backend-journey\\rest-api\\myportfolio\\core\\entities\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D78A6F6D-67BF-4B4E-A8EC-8814B141711E}|Core\\Core.csproj|solutionrelative:core\\entities\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D78A6F6D-67BF-4B4E-A8EC-8814B141711E}|Core\\Core.csproj|d:\\backend-journey\\rest-api\\myportfolio\\core\\entities\\portfolioitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D78A6F6D-67BF-4B4E-A8EC-8814B141711E}|Core\\Core.csproj|solutionrelative:core\\entities\\portfolioitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D78A6F6D-67BF-4B4E-A8EC-8814B141711E}|Core\\Core.csproj|d:\\backend-journey\\rest-api\\myportfolio\\core\\entities\\owner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D78A6F6D-67BF-4B4E-A8EC-8814B141711E}|Core\\Core.csproj|solutionrelative:core\\entities\\owner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Backend-Journey\\REST-API\\MyPortfolio\\Infrastructure\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\AppDbContext.cs",
+              "ToolTip": "D:\\Backend-Journey\\REST-API\\MyPortfolio\\Infrastructure\\AppDbContext.cs",
+              "RelativeToolTip": "Infrastructure\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T19:26:45.132Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "D:\\Backend-Journey\\REST-API\\MyPortfolio\\Infrastructure\\UnitOfWork\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\UnitOfWork\\UnitOfWork.cs",
+              "ToolTip": "D:\\Backend-Journey\\REST-API\\MyPortfolio\\Infrastructure\\UnitOfWork\\UnitOfWork.cs",
+              "RelativeToolTip": "Infrastructure\\UnitOfWork\\UnitOfWork.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T19:25:55.026Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Address.cs",
+              "DocumentMoniker": "D:\\Backend-Journey\\REST-API\\MyPortfolio\\Core\\Entities\\Address.cs",
+              "RelativeDocumentMoniker": "Core\\Entities\\Address.cs",
+              "ToolTip": "D:\\Backend-Journey\\REST-API\\MyPortfolio\\Core\\Entities\\Address.cs",
+              "RelativeToolTip": "Core\\Entities\\Address.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T19:25:44.31Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PortfolioItem.cs",
+              "DocumentMoniker": "D:\\Backend-Journey\\REST-API\\MyPortfolio\\Core\\Entities\\PortfolioItem.cs",
+              "RelativeDocumentMoniker": "Core\\Entities\\PortfolioItem.cs",
+              "ToolTip": "D:\\Backend-Journey\\REST-API\\MyPortfolio\\Core\\Entities\\PortfolioItem.cs",
+              "RelativeToolTip": "Core\\Entities\\PortfolioItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T19:25:41.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EntityBase.cs",
+              "DocumentMoniker": "D:\\Backend-Journey\\REST-API\\MyPortfolio\\Core\\Entities\\EntityBase.cs",
+              "RelativeDocumentMoniker": "Core\\Entities\\EntityBase.cs",
+              "ToolTip": "D:\\Backend-Journey\\REST-API\\MyPortfolio\\Core\\Entities\\EntityBase.cs",
+              "RelativeToolTip": "Core\\Entities\\EntityBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T19:25:38.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Owner.cs",
+              "DocumentMoniker": "D:\\Backend-Journey\\REST-API\\MyPortfolio\\Core\\Entities\\Owner.cs",
+              "RelativeDocumentMoniker": "Core\\Entities\\Owner.cs",
+              "ToolTip": "D:\\Backend-Journey\\REST-API\\MyPortfolio\\Core\\Entities\\Owner.cs",
+              "RelativeToolTip": "Core\\Entities\\Owner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T19:25:30.647Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
